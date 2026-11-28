@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="./assets/readme/hero.svg" width="100%" alt="Pablo Ian Laurino — Automation & Full-Stack Developer, based in Rosario, Argentina, working remotely">
+  <img src="./assets/readme/hero.svg" width="100%" alt="Pablo Ian Laurino — Automation & Full-Stack Developer, working remotely">
 </p>
 
 I build production-oriented tools for ISP and operational teams — scheduling platforms, inventory systems, monitoring dashboards, and WhatsApp/CRM automations. 15+ years across technical support, ISP operations, and team leadership, with hands-on freelance development since 2023. Self-taught, project-driven — the repos below show the range better than a resume does.
 
-- 🌐 Based in Rosario, Santa Fe, Argentina — working remotely
+- 🌐 Working remotely, available for international contracts
 - 🛠️ Python · FastAPI · Flask · JavaScript/TypeScript · React · Next.js
 - 🗄️ PostgreSQL · Supabase · MongoDB · SQLite · Docker · GitHub Actions · Vercel
 - 🔌 REST APIs, Webhooks, n8n, Botmaker, Google Apps Script, Chatwoot workflows
@@ -26,7 +26,7 @@ Also built (private, mentioned for context):
 ## Experience
 
 - **Automation & Freelance Developer** — Self-employed · Remote · Jul 2023–Present
-- **Administrative and Technical Supervisor** — Lemmon Internet SRL · Rosario · Nov 2019–Present
+- **Technical & NOC Operations Lead** — Regional ISP (6,000 subscribers) · Nov 2019–Present
 - **AI Training Contributor** — Outlier · Freelance · Remote · Feb 2024–Apr 2025
 
 ## Certifications
