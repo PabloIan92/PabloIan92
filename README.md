@@ -13,6 +13,9 @@ I build production-oriented tools for ISP and operational teams — scheduling p
 
 ## Selected projects
 
+- **[webhook-dlq-shield](https://github.com/PabloIan92/webhook-dlq-shield)** — Zero-loss FastAPI webhook intake, SHA-256 deduplication, SQLite WAL dead-letter queue, automatic exponential-backoff replay, and Telegram/Slack alerts ([Packaged Blueprint](https://pablian.gumroad.com/l/dtczmd)).
+- **[n8n-production-blueprints](https://github.com/PabloIan92/n8n-production-blueprints)** — Production n8n workflows (WhatsApp 8s Redis debouncer + Chatwoot, WISP/MikroTik outage triage, Zero-Loss Lead DLQ, and n8n Creator Hub templates).
+- **[mcp-isp-network-auditor](https://github.com/PabloIan92/mcp-isp-network-auditor)** — Apify Standby MCP Server for MikroTik RouterOS security audits, IPv4/CIDR overlap checks, and self-hosted vs SaaS ROI analysis (Node.js + Docker).
 - **[Fiakto](https://github.com/PabloIan92/Fiakto)** — Marketplace built with Next.js and Firebase.
 - **[sacabollos-aguila-blanca](https://github.com/PabloIan92/sacabollos-aguila-blanca)** — Operational app for an auto body shop, with photo uploads and Supabase backend.
 - **[isp-network-monitor](https://github.com/PabloIan92/isp-network-monitor)** — Multi-vendor monitoring dashboard unifying MikroTik, AirControl, Netonix, EdgeSwitch, SwOS, and OLTCloud into one operational view (Python, Flask, SQLite, systemd).
