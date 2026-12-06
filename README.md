@@ -20,6 +20,11 @@ I build production-oriented tools for ISP and operational teams — scheduling p
 | **[MikroTik RouterOS Security Auditor](https://pabloian92.github.io/isp-network-monitor/)** | Open DNS DDoS amplification, exposed Winbox/SSH/API, public SNMP, missing WAN drops + safe-mode `.rsc` patch | [Apify MCP ($0.05/audit)](https://apify.com/pabloian92/mcp-isp-network-auditor) · [Multi-Vendor NOC Repo](https://github.com/PabloIan92/isp-network-monitor) |
 | **[Webhook DLQ & Idempotency Lab](https://pabloian92.github.io/webhook-dlq-shield/)** | Stripe/GHL/Shopify/n8n payload audit, SHA-256 idempotency key, outage backoff simulator + HMAC guards | [Webhook DLQ Shield ($99/$499 DFY)](https://pablian.gumroad.com/l/dtczmd) · [FastAPI Repo](https://github.com/PabloIan92/webhook-dlq-shield) |
 
+## Apify Store Data & Lead Intelligence Actors (Browserless · Pay-Per-Event)
+
+- **[B2B Website Contact, Email & Tech Stack Enricher](https://apify.com/pabloian92/b2b-contact-tech-enricher)** — Extracts publicly displayed business emails, normalized phones, social profiles, JSON-LD company metadata, 35+ tech stack tools, and DNS MX/SPF/DMARC email provider (`$5 / 1,000 domains`, [Repo](https://github.com/PabloIan92/b2b-contact-tech-enricher)).
+- **[Shopify Store & Product Intelligence Scraper](https://apify.com/pabloian92/shopify-store-product-scraper)** — Fast browserless Shopify catalog & collection scraper extracting normalized pricing, discounts, stock availability, variant SKUs, public store emails, and 25+ installed Shopify apps (`$1 / 1,000 products`, [Repo](https://github.com/PabloIan92/shopify-store-product-scraper)).
+
 ## Selected projects
 
 - **[webhook-dlq-shield](https://github.com/PabloIan92/webhook-dlq-shield)** — Zero-loss FastAPI webhook intake, SHA-256 deduplication, SQLite WAL dead-letter queue, automatic exponential-backoff replay, and Telegram/Slack alerts ([Packaged Blueprint](https://pablian.gumroad.com/l/dtczmd)).
