@@ -11,6 +11,15 @@ I build production-oriented tools for ISP and operational teams — scheduling p
 - 🤖 Chatbots on WhatsApp Business Platform (Meta Cloud API), Telegram, and web widgets
 - 📡 ISP operations: MikroTik RouterOS, UniFi, NOC monitoring, PPPoE, QoS, DHCP, NAT
 
+## Free Interactive Security & Reliability Tools (100% Client-Side · CSP Locked)
+
+| Tool (Zero Upload) | What It Audits Locally | CI / AI Agent & Production Kits |
+| :--- | :--- | :--- |
+| **[Supabase RLS Guard](https://pabloian92.github.io/supabase-rls-auditor/)** | Missing Row Level Security, `USING (true)` policies, `SECURITY DEFINER` search_path hijacks, leaked keys | `uses: PabloIan92/supabase-rls-auditor@v1` · [Pro CI Kit ($49)](https://pablian.gumroad.com/l/scdaox) · [Apify MCP](https://apify.com/pabloian92/mcp-supabase-rls-auditor) |
+| **[n8n Production Readiness Auditor](https://pabloian92.github.io/n8n-production-blueprints/)** | Unauthenticated webhooks, missing DLQ/retries/timeouts, graph cycles, silent lead-loss ROI calculator | `uses: PabloIan92/n8n-production-blueprints@v1` · [DLQ Shield ($99)](https://pablian.gumroad.com/l/dtczmd) · [Apify MCP](https://apify.com/pabloian92/mcp-n8n-reliability-auditor) |
+| **[MikroTik RouterOS Security Auditor](https://pabloian92.github.io/isp-network-monitor/)** | Open DNS DDoS amplification, exposed Winbox/SSH/API, public SNMP, missing WAN drops + safe-mode `.rsc` patch | [Apify MCP ($0.05/audit)](https://apify.com/pabloian92/mcp-isp-network-auditor) · [Multi-Vendor NOC Repo](https://github.com/PabloIan92/isp-network-monitor) |
+| **[Webhook DLQ & Idempotency Lab](https://pabloian92.github.io/webhook-dlq-shield/)** | Stripe/GHL/Shopify/n8n payload audit, SHA-256 idempotency key, outage backoff simulator + HMAC guards | [Webhook DLQ Shield ($99/$499 DFY)](https://pablian.gumroad.com/l/dtczmd) · [FastAPI Repo](https://github.com/PabloIan92/webhook-dlq-shield) |
+
 ## Selected projects
 
 - **[webhook-dlq-shield](https://github.com/PabloIan92/webhook-dlq-shield)** — Zero-loss FastAPI webhook intake, SHA-256 deduplication, SQLite WAL dead-letter queue, automatic exponential-backoff replay, and Telegram/Slack alerts ([Packaged Blueprint](https://pablian.gumroad.com/l/dtczmd)).
