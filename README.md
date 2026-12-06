@@ -22,6 +22,7 @@ I build production-oriented tools for ISP and operational teams — scheduling p
 
 ## Apify Store Data & Lead Intelligence Actors (Browserless · Pay-Per-Event)
 
+- **[PDF Table Extractor to JSON, CSV & Markdown](https://apify.com/pabloian92/pdf-table-extractor)** — Browserless MuPDF table extraction from public PDFs into normalized JSON records, RFC-4180 CSV, and LLM-ready Markdown with strict per-hop SSRF defense (`$0.01 / PDF`, `$0` on failures, [Repo](https://github.com/PabloIan92/pdf-table-extractor)).
 - **[B2B Website Contact, Email & Tech Stack Enricher](https://apify.com/pabloian92/b2b-contact-tech-enricher)** — Extracts publicly displayed business emails, normalized phones, social profiles, JSON-LD company metadata, 35+ tech stack tools, and DNS MX/SPF/DMARC email provider (`$5 / 1,000 domains`, [Repo](https://github.com/PabloIan92/b2b-contact-tech-enricher)).
 - **[Shopify Store & Product Intelligence Scraper](https://apify.com/pabloian92/shopify-store-product-scraper)** — Fast browserless Shopify catalog & collection scraper extracting normalized pricing, discounts, stock availability, variant SKUs, public store emails, and 25+ installed Shopify apps (`$1 / 1,000 products`, [Repo](https://github.com/PabloIan92/shopify-store-product-scraper)).
 
