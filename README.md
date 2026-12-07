@@ -19,12 +19,21 @@ I build production-oriented tools for ISP and operational teams — scheduling p
 | **[n8n Production Readiness Auditor](https://pabloian92.github.io/n8n-production-blueprints/)** | Unauthenticated webhooks, missing DLQ/retries/timeouts, graph cycles, silent lead-loss ROI calculator | `uses: PabloIan92/n8n-production-blueprints@v1` · [DLQ Shield ($99)](https://pablian.gumroad.com/l/dtczmd) · [Apify MCP](https://apify.com/pabloian92/mcp-n8n-reliability-auditor) |
 | **[MikroTik RouterOS Security Auditor](https://pabloian92.github.io/isp-network-monitor/)** | Open DNS DDoS amplification, exposed Winbox/SSH/API, public SNMP, missing WAN drops + safe-mode `.rsc` patch | [Apify MCP ($0.05/audit)](https://apify.com/pabloian92/mcp-isp-network-auditor) · [Multi-Vendor NOC Repo](https://github.com/PabloIan92/isp-network-monitor) |
 | **[Webhook DLQ & Idempotency Lab](https://pabloian92.github.io/webhook-dlq-shield/)** | Stripe/GHL/Shopify/n8n payload audit, SHA-256 idempotency key, outage backoff simulator + HMAC guards | [Webhook DLQ Shield ($99/$499 DFY)](https://pablian.gumroad.com/l/dtczmd) · [FastAPI Repo](https://github.com/PabloIan92/webhook-dlq-shield) |
+| **[PDF Table Formatter & Batch Builder](https://pabloian92.github.io/pdf-table-extractor/)** | Client-side PDF/CSV/TSV table normalizer to JSON, RFC-4180 CSV & LLM Markdown + Apify batch snippet builder | [Apify PDF Extractor ($0.01/PDF)](https://apify.com/pabloian92/pdf-table-extractor) · [Repo](https://github.com/PabloIan92/pdf-table-extractor) |
 
-## Apify Store Data & Lead Intelligence Actors (Browserless · Pay-Per-Event)
+## Apify Store Data, E-Commerce & AI/RAG Actors (Browserless · Pay-Per-Event)
 
+- **[RSS & News Multi-Feed Aggregator for AI/RAG](https://apify.com/pabloian92/rss-news-llm-aggregator)** — XXE-safe RSS 2.0, Atom 1.0 & JSON Feed aggregator with HTML auto-discovery, SHA-256 deduplication, keyword filtering, and LLM/RAG-ready Markdown (`$2 / 1,000 feeds`, `$0` on failures, [Repo](https://github.com/PabloIan92/rss-news-llm-aggregator)).
+- **[WooCommerce Store Product & Pricing Scraper](https://apify.com/pabloian92/woocommerce-store-product-scraper)** — Fast 2.3s browserless WooCommerce Store API + JSON-LD/sitemap scraper extracting normalized pricing, discounts, stock, SKUs, and 30+ WordPress plugins (`$1 / 1,000 products`, [Repo](https://github.com/PabloIan92/woocommerce-store-product-scraper)).
 - **[PDF Table Extractor to JSON, CSV & Markdown](https://apify.com/pabloian92/pdf-table-extractor)** — Browserless MuPDF table extraction from public PDFs into normalized JSON records, RFC-4180 CSV, and LLM-ready Markdown with strict per-hop SSRF defense (`$0.01 / PDF`, `$0` on failures, [Repo](https://github.com/PabloIan92/pdf-table-extractor)).
 - **[B2B Website Contact, Email & Tech Stack Enricher](https://apify.com/pabloian92/b2b-contact-tech-enricher)** — Extracts publicly displayed business emails, normalized phones, social profiles, JSON-LD company metadata, 35+ tech stack tools, and DNS MX/SPF/DMARC email provider (`$5 / 1,000 domains`, [Repo](https://github.com/PabloIan92/b2b-contact-tech-enricher)).
 - **[Shopify Store & Product Intelligence Scraper](https://apify.com/pabloian92/shopify-store-product-scraper)** — Fast browserless Shopify catalog & collection scraper extracting normalized pricing, discounts, stock availability, variant SKUs, public store emails, and 25+ installed Shopify apps (`$1 / 1,000 products`, [Repo](https://github.com/PabloIan92/shopify-store-product-scraper)).
+
+## Production Kits & Subscriptions (Gumroad · Instant Download / License Key)
+
+- **[NetOps & MCP Audit API Gateway — Pro License ($19/mo)](https://pablian.gumroad.com/l/loollg)** — 5,000 req/hr API access covering Supabase SQL RLS, n8n reliability, IPv4/CIDR planning, and MCP manifest security auditing.
+- **[MCP Server Launch Kit v1 ($29)](https://pablian.gumroad.com/l/voenjr)** — Zero-dependency Node.js & Python Streamable HTTP MCP boilerplates, fail-closed SSRF guards, Apify PPE `.actor/` templates, `server.json`/`smithery.yaml`/`glama.json`, and manifest checker CLI.
+- **[Sovereign AI Mesh & Grand Council Kit v1 ($39)](https://pablian.gumroad.com/l/smojj)** — Cascading multi-provider LLM router with circuit breaker, 4-Chair consensus orchestrator, and SHA-256 cloud-edge vault scripts.
 
 ## Selected projects
 
