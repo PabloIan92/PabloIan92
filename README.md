@@ -1,65 +1,113 @@
 <p align="center">
-  <img src="./assets/readme/hero.svg" width="100%" alt="Pablo Ian Laurino — Automation & Full-Stack Developer, working remotely">
+  <img src="./assets/readme/hero.svg" width="100%" alt="Pablo Ian Laurino - Automation, Security and Full-Stack Systems Engineer">
 </p>
 
-I build production-oriented tools for ISP and operational teams — scheduling platforms, inventory systems, monitoring dashboards, and WhatsApp/CRM automations. 15+ years across technical support, ISP operations, and team leadership, with hands-on freelance development since 2023. Self-taught, project-driven — the repos below show the range better than a resume does.
+# Pablo Ian Laurino: Production Automation, Security & Data Tools for Developers and Teams
 
-- 🌐 Working remotely, available for international contracts
-- 🛠️ Python · FastAPI · Flask · JavaScript/TypeScript · React · Next.js
-- 🗄️ PostgreSQL · Supabase · MongoDB · SQLite · Docker · GitHub Actions · Vercel
-- 🔌 REST APIs, Webhooks, n8n, Botmaker, Google Apps Script, Chatwoot workflows
-- 🤖 Chatbots on WhatsApp Business Platform (Meta Cloud API), Telegram, and web widgets
-- 📡 ISP operations: MikroTik RouterOS, UniFi, NOC monitoring, PPPoE, QoS, DHCP, NAT
+I build zero-credentials security auditors, browserless Apify data actors, n8n reliability blueprints, and self-hosted webhook infrastructure for engineering teams, SaaS founders, and automation agencies. Every browser tool runs locally with zero uploads (`connect-src 'none'`), and every paid cloud actor or kit is backed by automated test suites and transparent pricing.
 
-## Free Interactive Security & Reliability Tools (100% Client-Side · CSP Locked)
+- **Try Now (Free 24-Tool Dev Hub):** [https://pabloian92.github.io/dev-automation-tools-hub/](https://pabloian92.github.io/dev-automation-tools-hub/)
+- **Apify Store Creator Profile (Pay-Per-Event Actors):** [https://apify.com/pabloian92](https://apify.com/pabloian92)
+- **Production Kits & API Licenses (Gumroad):** `$19/mo` to `$99` one-time, MIT License
+- **Core Stack:** Python, FastAPI, Node.js, TypeScript, React, Next.js, PostgreSQL, Supabase, Docker, n8n, MikroTik RouterOS
 
-| Tool (Zero Upload) | What It Audits Locally | CI / AI Agent & Production Kits |
+## Free Browser Tools & Chrome Extension (Local-First, Zero-Credentials)
+
+Every tool below runs 100% client-side with strict CSP (`connect-src 'none'`), read-only execution, and no data stored on external servers:
+
+| Tool (Free & Open-Source) | What It Audits or Extracts Locally | CI Action / Pro Kit & Cloud Actor |
 | :--- | :--- | :--- |
-| **[Supabase RLS Guard](https://pabloian92.github.io/supabase-rls-auditor/)** | Missing Row Level Security, `USING (true)` policies, `SECURITY DEFINER` search_path hijacks, leaked keys | `uses: PabloIan92/supabase-rls-auditor@v1` · [Pro CI Kit ($49)](https://pablian.gumroad.com/l/scdaox) · [Apify MCP](https://apify.com/pabloian92/mcp-supabase-rls-auditor) |
-| **[n8n Production Readiness Auditor](https://pabloian92.github.io/n8n-production-blueprints/)** | Unauthenticated webhooks, missing DLQ/retries/timeouts, graph cycles, silent lead-loss ROI calculator | `uses: PabloIan92/n8n-production-blueprints@v1` · [DLQ Shield ($99)](https://pablian.gumroad.com/l/dtczmd) · [Apify MCP](https://apify.com/pabloian92/mcp-n8n-reliability-auditor) |
-| **[MikroTik RouterOS Security Auditor](https://pabloian92.github.io/isp-network-monitor/)** | Open DNS DDoS amplification, exposed Winbox/SSH/API, public SNMP, missing WAN drops + safe-mode `.rsc` patch | [Apify MCP ($0.05/audit)](https://apify.com/pabloian92/mcp-isp-network-auditor) · [Multi-Vendor NOC Repo](https://github.com/PabloIan92/isp-network-monitor) |
-| **[Webhook DLQ & Idempotency Lab](https://pabloian92.github.io/webhook-dlq-shield/)** | Stripe/GHL/Shopify/n8n payload audit, SHA-256 idempotency key, outage backoff simulator + HMAC guards | [Webhook DLQ Shield ($99/$499 DFY)](https://pablian.gumroad.com/l/dtczmd) · [FastAPI Repo](https://github.com/PabloIan92/webhook-dlq-shield) |
-| **[PDF Table Formatter & Batch Builder](https://pabloian92.github.io/pdf-table-extractor/)** | Client-side PDF/CSV/TSV table normalizer to JSON, RFC-4180 CSV & LLM Markdown + Apify batch snippet builder | [Apify PDF Extractor ($0.01/PDF)](https://apify.com/pabloian92/pdf-table-extractor) · [Repo](https://github.com/PabloIan92/pdf-table-extractor) |
+| **[24-Tool Dev Automation Hub](https://pabloian92.github.io/dev-automation-tools-hub/)** | HMAC verifiers, Supabase RLS builders, MCP/RAG cost calculators, MikroTik hardening scripts | [GitHub Repo](https://github.com/PabloIan92/dev-automation-tools-hub) (6 tests passing) |
+| **[LLM Markdown & Table Clipper](https://pabloian92.github.io/page-to-llm-markdown-clipper/)** | Manifest V3 Chrome extension: webpage to clean Markdown, CSV/JSON tables, token count & RAG chunks | [Release v1.0.0 ZIP](https://github.com/PabloIan92/page-to-llm-markdown-clipper/releases/latest) · [Pro Key ($29)](https://pablian.gumroad.com/l/voenjr) |
+| **[Supabase RLS Guard](https://pabloian92.github.io/supabase-rls-auditor/)** | Missing Row Level Security, `USING (true)` policies, `SECURITY DEFINER` search_path risks, leaked keys | `uses: PabloIan92/supabase-rls-auditor@v1` · [Pro CI Pack ($49)](https://pablian.gumroad.com/l/scdaox) · [Apify MCP](https://apify.com/pabloian92/mcp-supabase-rls-auditor) |
+| **[n8n Production Readiness Auditor](https://pabloian92.github.io/n8n-production-blueprints/)** | Unauthenticated webhooks, missing DLQ/retries/timeouts, graph loops, monthly lead-loss ROI calculator | `uses: PabloIan92/n8n-production-blueprints@v1` · [DLQ Shield ($99)](https://pablian.gumroad.com/l/dtczmd) · [Apify MCP](https://apify.com/pabloian92/mcp-n8n-reliability-auditor) |
+| **[n8n AI & Revenue Catalog](https://pabloian92.github.io/n8n-ai-revenue-workflows/)** | 2 free importable n8n v1 starter workflows + interactive 12-workflow ROI calculator | [Full 12-Workflow Pack ($39)](https://pablian.gumroad.com/l/zvzqmv) · [Repo](https://github.com/PabloIan92/n8n-ai-revenue-workflows) |
+| **[MikroTik RouterOS Security Auditor](https://pabloian92.github.io/isp-network-monitor/)** | Open DNS amplification, exposed Winbox/SSH/API, public SNMP, missing WAN drops + safe-mode `.rsc` patch | [Apify MCP ($0.05/audit)](https://apify.com/pabloian92/mcp-isp-network-auditor) · [Repo](https://github.com/PabloIan92/isp-network-monitor) |
+| **[Webhook DLQ & Idempotency Lab](https://pabloian92.github.io/webhook-dlq-shield/)** | Stripe/GHL/Shopify/n8n payload audit, SHA-256 idempotency key, outage backoff simulator | [Webhook DLQ Shield ($99)](https://pablian.gumroad.com/l/dtczmd) · [FastAPI Repo](https://github.com/PabloIan92/webhook-dlq-shield) |
+| **[PDF Table Formatter](https://pabloian92.github.io/pdf-table-extractor/)** | Client-side table normalizer to JSON, RFC-4180 CSV & LLM Markdown + Apify batch builder | [Apify PDF Extractor ($0.01/PDF)](https://apify.com/pabloian92/pdf-table-extractor) · [Repo](https://github.com/PabloIan92/pdf-table-extractor) |
 
-## Apify Store Data, E-Commerce & AI/RAG Actors (Browserless · Pay-Per-Event)
+## Quickstart: Run Locally or via CLI in 30 Seconds
 
-- **[RSS & News Multi-Feed Aggregator for AI/RAG](https://apify.com/pabloian92/rss-news-llm-aggregator)** — XXE-safe RSS 2.0, Atom 1.0 & JSON Feed aggregator with HTML auto-discovery, SHA-256 deduplication, keyword filtering, and LLM/RAG-ready Markdown (`$2 / 1,000 feeds`, `$0` on failures, [Repo](https://github.com/PabloIan92/rss-news-llm-aggregator)).
-- **[WooCommerce Store Product & Pricing Scraper](https://apify.com/pabloian92/woocommerce-store-product-scraper)** — Fast 2.3s browserless WooCommerce Store API + JSON-LD/sitemap scraper extracting normalized pricing, discounts, stock, SKUs, and 30+ WordPress plugins (`$1 / 1,000 products`, [Repo](https://github.com/PabloIan92/woocommerce-store-product-scraper)).
-- **[PDF Table Extractor to JSON, CSV & Markdown](https://apify.com/pabloian92/pdf-table-extractor)** — Browserless MuPDF table extraction from public PDFs into normalized JSON records, RFC-4180 CSV, and LLM-ready Markdown with strict per-hop SSRF defense (`$0.01 / PDF`, `$0` on failures, [Repo](https://github.com/PabloIan92/pdf-table-extractor)).
-- **[B2B Website Contact, Email & Tech Stack Enricher](https://apify.com/pabloian92/b2b-contact-tech-enricher)** — Extracts publicly displayed business emails, normalized phones, social profiles, JSON-LD company metadata, 35+ tech stack tools, and DNS MX/SPF/DMARC email provider (`$5 / 1,000 domains`, [Repo](https://github.com/PabloIan92/b2b-contact-tech-enricher)).
-- **[Shopify Store & Product Intelligence Scraper](https://apify.com/pabloian92/shopify-store-product-scraper)** — Fast browserless Shopify catalog & collection scraper extracting normalized pricing, discounts, stock availability, variant SKUs, public store emails, and 25+ installed Shopify apps (`$1 / 1,000 products`, [Repo](https://github.com/PabloIan92/shopify-store-product-scraper)).
+Audit any Supabase project for RLS bypasses with zero external dependencies, or call a hosted Pay-Per-Event Apify Actor directly:
 
-## Production Kits & Subscriptions (Gumroad · Instant Download / License Key)
+```bash
+# 1. Local zero-dependency Supabase RLS scan (Python 3.11+)
+git clone https://github.com/PabloIan92/supabase-rls-auditor.git
+cd supabase-rls-auditor && python3 -m auditor ./your-project --format json
 
-- **[NetOps & MCP Audit API Gateway — Pro License ($19/mo)](https://pablian.gumroad.com/l/loollg)** — 5,000 req/hr API access covering Supabase SQL RLS, n8n reliability, IPv4/CIDR planning, and MCP manifest security auditing.
-- **[MCP Server Launch Kit v1 ($29)](https://pablian.gumroad.com/l/voenjr)** — Zero-dependency Node.js & Python Streamable HTTP MCP boilerplates, fail-closed SSRF guards, Apify PPE `.actor/` templates, `server.json`/`smithery.yaml`/`glama.json`, and manifest checker CLI.
-- **[Sovereign AI Mesh & Grand Council Kit v1 ($39)](https://pablian.gumroad.com/l/smojj)** — Cascading multi-provider LLM router with circuit breaker, 4-Chair consensus orchestrator, and SHA-256 cloud-edge vault scripts.
+# 2. Run hosted PDF Table Extractor on Apify ($0.01 per PDF, $0 on errors)
+apify call pabloian92/pdf-table-extractor --input '{"pdfUrls":["https://raw.githubusercontent.com/PabloIan92/pdf-table-extractor/main/examples/sample-quarterly-financials.pdf"]}'
+```
 
-## Selected projects
+Sample verified JSON output from `supabase-rls-auditor`:
 
-- **[webhook-dlq-shield](https://github.com/PabloIan92/webhook-dlq-shield)** — Zero-loss FastAPI webhook intake, SHA-256 deduplication, SQLite WAL dead-letter queue, automatic exponential-backoff replay, and Telegram/Slack alerts ([Packaged Blueprint](https://pablian.gumroad.com/l/dtczmd)).
-- **[n8n-production-blueprints](https://github.com/PabloIan92/n8n-production-blueprints)** — Production n8n workflows (WhatsApp 8s Redis debouncer + Chatwoot, WISP/MikroTik outage triage, Zero-Loss Lead DLQ, and n8n Creator Hub templates).
-- **[mcp-isp-network-auditor](https://github.com/PabloIan92/mcp-isp-network-auditor)** — Apify Standby MCP Server for MikroTik RouterOS security audits, IPv4/CIDR overlap checks, and self-hosted vs SaaS ROI analysis (Node.js + Docker).
-- **[Fiakto](https://github.com/PabloIan92/Fiakto)** — Marketplace built with Next.js and Firebase.
-- **[sacabollos-aguila-blanca](https://github.com/PabloIan92/sacabollos-aguila-blanca)** — Operational app for an auto body shop, with photo uploads and Supabase backend.
-- **[isp-network-monitor](https://github.com/PabloIan92/isp-network-monitor)** — Multi-vendor monitoring dashboard unifying MikroTik, AirControl, Netonix, EdgeSwitch, SwOS, and OLTCloud into one operational view (Python, Flask, SQLite, systemd).
-- **[customerservice-sales-bot-skill](https://github.com/PabloIan92/customerservice-sales-bot-skill)** — Self-hosted customer service + sales chatbot on n8n and Chatwoot, wired to the WhatsApp Business Platform (Meta Cloud API), Telegram, and web/email channels, including migrating a WhatsApp number off a BSP and safely editing a live automation workflow through its API.
-- **[gas-pos-inventory-saas](https://github.com/PabloIan92/gas-pos-inventory-saas)** — Point-of-sale and inventory SaaS built on Google Apps Script.
+```json
+{
+  "summary": { "total": 1, "critical": 1, "high": 0 },
+  "findings": [
+    {
+      "rule_id": "RLS-001",
+      "severity": "CRITICAL",
+      "title": "Public table has RLS disabled",
+      "file": "001_init.sql",
+      "line": 1,
+      "fix": "ALTER TABLE public.orders ENABLE ROW LEVEL SECURITY;"
+    }
+  ]
+}
+```
 
-Also built (private, mentioned for context):
-- **ISPcalendar** — multi-company field operations platform (React, FastAPI, MongoDB) with mobile assignments, GPS, trips/pauses, absences, dashboards, and roles.
-- **StockControl** — sales and inventory platform (Next.js 14, TypeScript, Supabase) modernized from a Google Apps Script/Sheets workflow into a typed full-stack app with auth, SQL migrations, and transactional APIs.
+## Apify Store Actors (Browserless, SSRF-Hardened, Pay-Per-Event)
 
-## Experience
+All actors run browserless with strict per-hop SSRF validation and charge `$0` on failed runs:
 
-- **Automation & Freelance Developer** — Self-employed · Remote · Jul 2023–Present
-- **Technical & NOC Operations Lead** — Regional ISP (6,000 subscribers) · Nov 2019–Present
-- **AI Training Contributor** — Outlier · Freelance · Remote · Feb 2024–Apr 2025
+| Actor | What It Extracts / Audits | Verified Benchmark | Transparent PPE Pricing |
+| :--- | :--- | :--- | :--- |
+| **[RSS & News Multi-Feed Aggregator](https://apify.com/pabloian92/rss-news-llm-aggregator)** | XXE-safe RSS 2.0, Atom & JSON Feeds to deduped Markdown/JSON for RAG | 30 items in 4.6s · 41 tests | `$0.002/feed` (`$2 / 1,000 feeds`) |
+| **[WooCommerce Store Product Scraper](https://apify.com/pabloian92/woocommerce-store-product-scraper)** | Normalized pricing, discounts, stock, SKUs & 30+ WP plugins | 20 products in 2.3s · 10 tests | `$0.001/product` (`$1 / 1,000`) |
+| **[Shopify Store & Product Scraper](https://apify.com/pabloian92/shopify-store-product-scraper)** | Catalog pricing, discounts, variant SKUs, public emails & 25+ apps | 10 products in 3.1s · 5 tests | `$0.001/product` (`$1 / 1,000`) |
+| **[PDF Table Extractor](https://apify.com/pabloian92/pdf-table-extractor)** | Public PDF tables to JSON records, RFC-4180 CSV & Markdown | 3 tables / 21 rows in 7.8s · 8 tests | `$0.01/PDF` (`$0` on errors) |
+| **[B2B Contact & Tech Stack Enricher](https://apify.com/pabloian92/b2b-contact-tech-enricher)** | Public business emails, phones, JSON-LD, 35+ tech signals & DNS MX/SPF | 3 domains in 2.8s · 7 tests | `$0.005/domain` (`$5 / 1,000`) |
+| **[MCP Network, n8n, Supabase & Webhook Auditors](https://apify.com/pabloian92)** | 4 hosted Apify Standby MCP servers for Cursor, Claude & Windsurf | 100% deterministic rule checks | `$0.03` to `$0.05/audit` |
 
-## Certifications
+## Production Kits & Subscriptions (Gumroad, Instant Download)
 
-MikroTik Certified Network Associate (MTCNA) · UniFi Professional Certifications (Full Stack; Routing, Switching & Cybersecurity; Wireless) · HackerRank: Software Engineer, Frontend Developer (React), SQL Advanced, JavaScript Intermediate, Python Basic
+| Kit / Subscription | What Is Included | Pricing & License |
+| :--- | :--- | :--- |
+| **[Webhook DLQ Shield](https://pablian.gumroad.com/l/dtczmd)** | FastAPI + SQLite WAL webhook intake, SHA-256 dedupe, exponential replay & Telegram/Slack alerts (7 tests) | `$99` one-time (`$499` 72h DFY) · MIT License |
+| **[Supabase RLS Auditor Pro](https://pablian.gumroad.com/l/scdaox)** | CI guardrails, multi-tenant RLS migration templates & automated audit scripts | `$49` one-time · MIT License |
+| **[n8n AI & Revenue 12-Workflow Pack](https://pablian.gumroad.com/l/zvzqmv)** | 12 importable n8n v1 JSON workflows with retry/backoff, DLQ & Python validator (12 checks passing) | `$39` one-time · MIT License |
+| **[Sovereign AI Mesh & Grand Council Kit](https://pablian.gumroad.com/l/smojj)** | Zero-dependency Python multi-provider circuit-breaker router, 4-Chair consensus & SHA-256 vault (9 tests) | `$39` one-time · MIT License |
+| **[MCP Server Launch Kit v1](https://pablian.gumroad.com/l/voenjr)** | Node.js & Python Streamable HTTP MCP templates, fail-closed SSRF guard, registry configs & CLI (11 tests) | `$29` one-time · MIT License |
+| **[NetOps & MCP Audit API Pro](https://pablian.gumroad.com/l/loollg)** | Stateless HTTP API (`5,000 req/hr`) for Supabase SQL, n8n, CIDR & MCP manifest audits (54 tests) | `$19/month` · Cancel anytime |
 
-## Get in touch
+## Selected Open-Source Repositories
 
-[LinkedIn](https://linkedin.com/in/pablo-ian-laurino-263aa5145) · pabloianlaurino@gmail.com
+- **[webhook-dlq-shield](https://github.com/PabloIan92/webhook-dlq-shield):** Zero-loss FastAPI webhook intake, SHA-256 deduplication, SQLite WAL DLQ, and automatic backoff replay.
+- **[supabase-rls-auditor](https://github.com/PabloIan92/supabase-rls-auditor):** Zero-dependency Python CLI, GitHub Action, and in-browser scanner for Postgres RLS & `SECURITY DEFINER` bugs.
+- **[n8n-production-blueprints](https://github.com/PabloIan92/n8n-production-blueprints):** Production n8n workflows, GitHub Action CI gate, and local browser readiness scanner.
+- **[isp-network-monitor](https://github.com/PabloIan92/isp-network-monitor):** Multi-vendor ISP/WISP monitoring dashboard (MikroTik, AirControl, Netonix, EdgeSwitch, SwOS, OLTCloud) + client-side RouterOS auditor.
+- **[customerservice-sales-bot-skill](https://github.com/PabloIan92/customerservice-sales-bot-skill):** Self-hosted n8n + Chatwoot automation wired to WhatsApp Business Cloud API, Telegram, and web channels.
+- **[gas-pos-inventory-saas](https://github.com/PabloIan92/gas-pos-inventory-saas):** Zero-subscription point-of-sale and inventory toolkit built on Google Apps Script.
+
+## Experience & Certifications
+
+- **Automation & Full-Stack Systems Engineer:** Remote, international contracts (Jul 2023 - Present).
+- **Technical & NOC Operations Lead:** Regional ISP serving 6,000 subscribers (Nov 2019 - Present).
+- **AI Training Contributor:** Outlier, remote freelance (Feb 2024 - Apr 2025).
+- **Certifications:** MikroTik Certified Network Associate (MTCNA) · UniFi Full Stack, Routing/Switching/Cybersecurity & Wireless · HackerRank (Software Engineer, React, SQL Advanced, JS Intermediate, Python Basic).
+
+## Security, Privacy & FAQ
+
+### Do any of the free browser tools upload my SQL, workflows, or router configs?
+No. Every browser tool on `pabloian92.github.io` enforces a strict Content Security Policy with `connect-src 'none'`. All parsing, HMAC checks, and rule audits run locally inside your browser tab with zero credentials and no data stored.
+
+### How are the Apify Actors billed and secured?
+Every Apify Actor uses transparent Pay-Per-Event pricing (`$0.001` to `$0.05` per successful unit) with `$0` charged on failures. All outbound HTTP fetches enforce fail-closed SSRF guards blocking private networks, loopback addresses, and cloud metadata endpoints.
+
+### Can I use the Gumroad kits in commercial or client projects?
+Yes. Every downloadable code/workflow kit ships under the MIT License for unlimited personal, internal, and client deployments, with zero vendor lock-in and zero telemetry.
+
+## Contact
+
+[LinkedIn](https://linkedin.com/in/pablo-ian-laurino-263aa5145) · `pabloianlaurino@gmail.com`
